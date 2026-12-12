@@ -14,14 +14,14 @@ x install CodeWhale
 
 ## Code insight
 
-Total: **2,259,532** lines of code across **3444** files in the top 5 languages.
+Total: **2,260,295** lines of code across **3444** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,771,658 | 51,442 | 110,536 | 1873 |
-| Json | 213,004 | 0 | 0 | 645 |
-| JavaScript | 160,195 | 7,733 | 3,240 | 299 |
-| TypeScript | 63,321 | 4,852 | 4,701 | 554 |
+| Rust | 1,772,394 | 51,440 | 110,558 | 1873 |
+| Json | 213,001 | 0 | 0 | 645 |
+| JavaScript | 160,224 | 7,733 | 3,242 | 299 |
+| TypeScript | 63,322 | 4,852 | 4,701 | 554 |
 | Python | 19,686 | 524 | 2,348 | 73 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **2,259,532** lines of code across **3444** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.5` (2026-12-09)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 - **Assets in release**: 39
 
 ## Popularity
 
-- **Stars**: 41,244 · **Forks**: 3,587 · **Open issues**: 3,348 · **Contributors**: 298
+- **Stars**: 41,243 · **Forks**: 3,587 · **Open issues**: 3,352 · **Contributors**: 299
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 2865 · **Open PRs**: 27 · **Closed issues**: 3291 · **Open issues**: 57 · **Commits**: 16961
+- **Releases**: 143 · **Merged PRs**: 2873 · **Open PRs**: 36 · **Closed issues**: 3291 · **Open issues**: 61 · **Commits**: 16980
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 28 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-21 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-12 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 27 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-17 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-22 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for CodeWhale lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:18:53Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:51:20Z._
