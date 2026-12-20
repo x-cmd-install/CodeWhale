@@ -14,14 +14,14 @@ x install CodeWhale
 
 ## Code insight
 
-Total: **2,321,705** lines of code across **3549** files in the top 5 languages.
+Total: **2,326,609** lines of code across **3554** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,824,983 | 51,398 | 112,974 | 1964 |
+| Rust | 1,829,896 | 51,403 | 113,225 | 1969 |
 | Json | 215,595 | 0 | 15 | 646 |
 | JavaScript | 161,816 | 7,733 | 3,316 | 302 |
-| TypeScript | 65,062 | 4,847 | 4,839 | 560 |
+| TypeScript | 65,065 | 4,847 | 4,839 | 560 |
 | Python | 20,564 | 525 | 2,499 | 77 |
 
 ## Source
@@ -38,22 +38,22 @@ Total: **2,321,705** lines of code across **3549** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 41,280 · **Forks**: 3,594 · **Open issues**: 3,377 · **Contributors**: 308
+- **Stars**: 41,288 · **Forks**: 3,598 · **Open issues**: 3,379 · **Contributors**: 309
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 2917 · **Open PRs**: 30 · **Closed issues**: 3312 · **Open issues**: 65 · **Commits**: 17345
+- **Releases**: 143 · **Merged PRs**: 2920 · **Open PRs**: 34 · **Closed issues**: 3312 · **Open issues**: 67 · **Commits**: 17373
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-22 | 24 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-24 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-29 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-20 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-30 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for CodeWhale lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:04:59Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:59:09Z._
