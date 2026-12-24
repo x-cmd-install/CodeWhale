@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+Open-source agent for terminal, web, and desktop. Contributions always welcome!
 
 [![x-cmd/install — CodeWhale Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/CodeWhale.svg?lang=zh)](https://x-cmd.com/install/CodeWhale)
 
@@ -14,14 +14,14 @@ x install CodeWhale
 
 ## 代码洞察
 
-合计: **2,360,641** 行代码（覆盖前 5 种语言、共 **3661** 个文件）。
+合计: **2,363,328** 行代码（覆盖前 5 种语言、共 **3664** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 1,857,188 | 51,604 | 114,961 | 2050 |
-| Json | 217,134 | 0 | 15 | 649 |
-| JavaScript | 163,492 | 7,727 | 3,436 | 305 |
-| TypeScript | 67,678 | 4,857 | 5,035 | 579 |
+| Rust | 1,859,594 | 51,581 | 115,087 | 2053 |
+| Json | 217,144 | 0 | 15 | 649 |
+| JavaScript | 163,758 | 7,726 | 3,443 | 305 |
+| TypeScript | 67,683 | 4,857 | 5,035 | 579 |
 | Python | 20,609 | 522 | 2,503 | 78 |
 
 ## 源代码
@@ -33,27 +33,27 @@ x install CodeWhale
 ## 发布
 
 - **最新版本**: `v0.10.5` (2026-12-09)
-- **最近提交**: 2026-12-23
+- **最近提交**: 2026-12-24
 - **Release 含资产**: 39 个
 
 ## 流行度
 
-- **Star**: 41,310 · **Fork**: 3,608 · **开放 issue**: 3,413 · **贡献者**: 317
+- **Star**: 41,314 · **Fork**: 3,610 · **开放 issue**: 3,413 · **贡献者**: 317
 
 ## 累计统计
 
-- **发布数**: 143 · **已合并 PR**: 2960 · **开放 PR**: 19 · **已关闭 issue**: 3317 · **开放 issue**: 96 · **提交数**: 17590
+- **发布数**: 143 · **已合并 PR**: 2965 · **开放 PR**: 27 · **已关闭 issue**: 3317 · **开放 issue**: 96 · **提交数**: 17606
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 22 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-28 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-02 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-24 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 22 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-29 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-03 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -108,4 +108,4 @@ CodeWhale 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:03:32Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:07:12Z._

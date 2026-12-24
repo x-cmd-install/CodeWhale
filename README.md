@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+Open-source agent for terminal, web, and desktop. Contributions always welcome!
 
 [![x-cmd/install — CodeWhale Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/CodeWhale.svg)](https://x-cmd.com/install/CodeWhale)
 
@@ -14,14 +14,14 @@ x install CodeWhale
 
 ## Code insight
 
-Total: **2,360,641** lines of code across **3661** files in the top 5 languages.
+Total: **2,363,328** lines of code across **3664** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,857,188 | 51,604 | 114,961 | 2050 |
-| Json | 217,134 | 0 | 15 | 649 |
-| JavaScript | 163,492 | 7,727 | 3,436 | 305 |
-| TypeScript | 67,678 | 4,857 | 5,035 | 579 |
+| Rust | 1,859,594 | 51,581 | 115,087 | 2053 |
+| Json | 217,144 | 0 | 15 | 649 |
+| JavaScript | 163,758 | 7,726 | 3,443 | 305 |
+| TypeScript | 67,683 | 4,857 | 5,035 | 579 |
 | Python | 20,609 | 522 | 2,503 | 78 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **2,360,641** lines of code across **3661** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.5` (2026-12-09)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 39
 
 ## Popularity
 
-- **Stars**: 41,310 · **Forks**: 3,608 · **Open issues**: 3,413 · **Contributors**: 317
+- **Stars**: 41,314 · **Forks**: 3,610 · **Open issues**: 3,413 · **Contributors**: 317
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 2960 · **Open PRs**: 19 · **Closed issues**: 3317 · **Open issues**: 96 · **Commits**: 17590
+- **Releases**: 143 · **Merged PRs**: 2965 · **Open PRs**: 27 · **Closed issues**: 3317 · **Open issues**: 96 · **Commits**: 17606
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 22 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-28 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-02 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-24 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 22 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-29 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-03 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for CodeWhale lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:03:27Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:07:11Z._
