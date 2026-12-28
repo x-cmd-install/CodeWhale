@@ -38,22 +38,22 @@ Total: **2,491,486** lines of code across **3972** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 41,313 · **Forks**: 3,614 · **Open issues**: 3,420 · **Contributors**: 326
+- **Stars**: 41,309 · **Forks**: 3,622 · **Open issues**: 3,425 · **Contributors**: 326
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 3014 · **Open PRs**: 24 · **Closed issues**: 3326 · **Open issues**: 94 · **Commits**: 17827
+- **Releases**: 143 · **Merged PRs**: 3014 · **Open PRs**: 25 · **Closed issues**: 3337 · **Open issues**: 88 · **Commits**: 17827
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-30 | 22 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-01 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-06 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-28 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-01 | 21 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-02 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-07 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for CodeWhale lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:39:16Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:15:14Z._
