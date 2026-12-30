@@ -14,14 +14,14 @@ x install CodeWhale
 
 ## Code insight
 
-Total: **2,504,938** lines of code across **3998** files in the top 5 languages.
+Total: **2,511,004** lines of code across **4011** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,966,041 | 51,259 | 121,602 | 2305 |
-| Json | 228,683 | 0 | 0 | 658 |
+| Rust | 1,971,728 | 51,245 | 121,864 | 2318 |
+| Json | 229,056 | 0 | 0 | 658 |
 | JavaScript | 174,893 | 7,726 | 3,949 | 323 |
-| TypeScript | 78,293 | 4,868 | 5,890 | 633 |
+| TypeScript | 78,299 | 4,868 | 5,890 | 633 |
 | Python | 20,936 | 526 | 2,536 | 79 |
 
 ## Source
@@ -32,72 +32,72 @@ Total: **2,504,938** lines of code across **3998** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.10.5` (2026-12-09)
-- **Last commit**: 2026-12-28
+- **Latest**: `v0.10.6` (2026-12-30)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 39
 
 ## Popularity
 
-- **Stars**: 41,319 · **Forks**: 3,623 · **Open issues**: 3,427 · **Contributors**: 327
+- **Stars**: 41,311 · **Forks**: 3,627 · **Open issues**: 3,430 · **Contributors**: 327
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 3014 · **Open PRs**: 34 · **Closed issues**: 3338 · **Open issues**: 89 · **Commits**: 17889
+- **Releases**: 144 · **Merged PRs**: 3014 · **Open PRs**: 41 · **Closed issues**: 3338 · **Open issues**: 92 · **Commits**: 17905
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 21 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 22 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [codew-android-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codew-android-arm64) | 136.3 MiB | `other` |
-| [codew-linux-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codew-linux-arm64) | 131.1 MiB | `native/linux/arm64` |
-| [codew-linux-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codew-linux-x64) | 160.7 MiB | `other` |
-| [codew-macos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codew-macos-arm64) | 131.9 MiB | `native/darwin/arm64` |
-| [codew-macos-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codew-macos-x64) | 148.6 MiB | `native/darwin/x64` |
-| [codew-ohos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codew-ohos-arm64) | 135.4 MiB | `other` |
-| [codew-windows-arm64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codew-windows-arm64.exe) | 161.9 MiB | `native/win/arm64` |
-| [codew-windows-x64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codew-windows-x64.exe) | 203.2 MiB | `native/win/x64` |
-| [codewhale-android-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-android-arm64) | 136.3 MiB | `other` |
-| [codewhale-android-arm64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-android-arm64.tar.gz) | 127.4 MiB | `native/linux/arm64` |
-| [codewhale-artifacts-sha256.txt](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-artifacts-sha256.txt) | 3.3 KiB | `other` |
-| [codewhale-artifacts-sha256.txt.sig](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-artifacts-sha256.txt.sig) | 89 B | `other` |
-| [codewhale-bundles-sha256.txt](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-bundles-sha256.txt) | 957 B | `other` |
-| [codewhale-linux-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-linux-arm64) | 131.1 MiB | `native/linux/arm64` |
-| [codewhale-linux-arm64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-linux-arm64.tar.gz) | 126.8 MiB | `native/linux/arm64` |
-| [codewhale-linux-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-linux-x64) | 160.7 MiB | `other` |
-| [codewhale-linux-x64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-linux-x64.tar.gz) | 137.8 MiB | `native/unknown` |
-| [codewhale-macos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-macos-arm64) | 131.9 MiB | `native/darwin/arm64` |
-| [codewhale-macos-arm64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-macos-arm64.tar.gz) | 124.2 MiB | `native/darwin/arm64` |
-| [codewhale-macos-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-macos-x64) | 148.6 MiB | `native/darwin/x64` |
-| [codewhale-macos-x64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-macos-x64.tar.gz) | 133.1 MiB | `native/darwin/x64` |
-| [codewhale-ohos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-ohos-arm64) | 135.4 MiB | `other` |
-| [codewhale-ohos-arm64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-ohos-arm64.tar.gz) | 126.4 MiB | `native/linux/arm64` |
-| [codewhale-tui-android-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-android-arm64) | 136.3 MiB | `other` |
-| [codewhale-tui-linux-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-linux-arm64) | 131.1 MiB | `native/linux/arm64` |
-| [codewhale-tui-linux-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-linux-x64) | 160.7 MiB | `other` |
-| [codewhale-tui-macos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-macos-arm64) | 131.9 MiB | `native/darwin/arm64` |
-| [codewhale-tui-macos-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-macos-x64) | 148.6 MiB | `native/darwin/x64` |
-| [codewhale-tui-ohos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-ohos-arm64) | 135.4 MiB | `other` |
-| [codewhale-tui-windows-arm64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-windows-arm64.exe) | 161.9 MiB | `native/win/arm64` |
-| [codewhale-tui-windows-x64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-windows-x64.exe) | 203.2 MiB | `native/win/x64` |
-| [codewhale-windows-arm64-portable.zip](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-windows-arm64-portable.zip) | 135.5 MiB | `native/win/arm64` |
-| [codewhale-windows-arm64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-windows-arm64.exe) | 161.9 MiB | `native/win/arm64` |
-| [codewhale-windows-arm64.zip](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-windows-arm64.zip) | 135.5 MiB | `native/win/arm64` |
-| [codewhale-windows-x64-portable.zip](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-windows-x64-portable.zip) | 145.4 MiB | `native/win/x64` |
-| [codewhale-windows-x64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-windows-x64.exe) | 203.2 MiB | `native/win/x64` |
-| [codewhale-windows-x64.zip](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-windows-x64.zip) | 145.4 MiB | `native/win/x64` |
-| [codewhale.bat](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale.bat) | 196 B | `other` |
-| [CodeWhaleSetup.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/CodeWhaleSetup.exe) | 72.2 MiB | `other` |
+| [codew-android-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codew-android-arm64) | 147.7 MiB | `other` |
+| [codew-linux-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codew-linux-arm64) | 142.3 MiB | `native/linux/arm64` |
+| [codew-linux-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codew-linux-x64) | 174.2 MiB | `other` |
+| [codew-macos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codew-macos-arm64) | 143.7 MiB | `native/darwin/arm64` |
+| [codew-macos-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codew-macos-x64) | 161.5 MiB | `native/darwin/x64` |
+| [codew-ohos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codew-ohos-arm64) | 146.9 MiB | `other` |
+| [codew-windows-arm64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codew-windows-arm64.exe) | 176.2 MiB | `native/win/arm64` |
+| [codew-windows-x64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codew-windows-x64.exe) | 220.8 MiB | `native/win/x64` |
+| [codewhale-android-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-android-arm64) | 147.7 MiB | `other` |
+| [codewhale-android-arm64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-android-arm64.tar.gz) | 138.6 MiB | `native/linux/arm64` |
+| [codewhale-artifacts-sha256.txt](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-artifacts-sha256.txt) | 3.3 KiB | `other` |
+| [codewhale-artifacts-sha256.txt.sig](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-artifacts-sha256.txt.sig) | 89 B | `other` |
+| [codewhale-bundles-sha256.txt](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-bundles-sha256.txt) | 957 B | `other` |
+| [codewhale-linux-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-linux-arm64) | 142.3 MiB | `native/linux/arm64` |
+| [codewhale-linux-arm64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-linux-arm64.tar.gz) | 138.3 MiB | `native/linux/arm64` |
+| [codewhale-linux-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-linux-x64) | 174.2 MiB | `other` |
+| [codewhale-linux-x64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-linux-x64.tar.gz) | 150.2 MiB | `native/unknown` |
+| [codewhale-macos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-macos-arm64) | 143.7 MiB | `native/darwin/arm64` |
+| [codewhale-macos-arm64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-macos-arm64.tar.gz) | 136.1 MiB | `native/darwin/arm64` |
+| [codewhale-macos-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-macos-x64) | 161.5 MiB | `native/darwin/x64` |
+| [codewhale-macos-x64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-macos-x64.tar.gz) | 145.5 MiB | `native/darwin/x64` |
+| [codewhale-ohos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-ohos-arm64) | 146.9 MiB | `other` |
+| [codewhale-ohos-arm64.tar.gz](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-ohos-arm64.tar.gz) | 137.6 MiB | `native/linux/arm64` |
+| [codewhale-tui-android-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-tui-android-arm64) | 147.7 MiB | `other` |
+| [codewhale-tui-linux-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-tui-linux-arm64) | 142.3 MiB | `native/linux/arm64` |
+| [codewhale-tui-linux-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-tui-linux-x64) | 174.2 MiB | `other` |
+| [codewhale-tui-macos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-tui-macos-arm64) | 143.7 MiB | `native/darwin/arm64` |
+| [codewhale-tui-macos-x64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-tui-macos-x64) | 161.5 MiB | `native/darwin/x64` |
+| [codewhale-tui-ohos-arm64](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-tui-ohos-arm64) | 146.9 MiB | `other` |
+| [codewhale-tui-windows-arm64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-tui-windows-arm64.exe) | 176.2 MiB | `native/win/arm64` |
+| [codewhale-tui-windows-x64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-tui-windows-x64.exe) | 220.8 MiB | `native/win/x64` |
+| [codewhale-windows-arm64-portable.zip](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-windows-arm64-portable.zip) | 148.0 MiB | `native/win/arm64` |
+| [codewhale-windows-arm64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-windows-arm64.exe) | 176.2 MiB | `native/win/arm64` |
+| [codewhale-windows-arm64.zip](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-windows-arm64.zip) | 148.0 MiB | `native/win/arm64` |
+| [codewhale-windows-x64-portable.zip](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-windows-x64-portable.zip) | 158.5 MiB | `native/win/x64` |
+| [codewhale-windows-x64.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-windows-x64.exe) | 220.8 MiB | `native/win/x64` |
+| [codewhale-windows-x64.zip](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale-windows-x64.zip) | 158.5 MiB | `native/win/x64` |
+| [codewhale.bat](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/codewhale.bat) | 196 B | `other` |
+| [CodeWhaleSetup.exe](https://github.com/Hmbown/CodeWhale/releases/download/v0.10.6/CodeWhaleSetup.exe) | 78.7 MiB | `other` |
 
 ## Improve this data
 
@@ -108,4 +108,4 @@ Install metadata for CodeWhale lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:03:22Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:11:24Z._
