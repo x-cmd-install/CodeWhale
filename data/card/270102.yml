@@ -1,0 +1,208 @@
+about:
+  description: "Open-source agent for terminal, web, and desktop. Contributions always welcome!"
+  license: MIT
+  homepage: https://codewhale.net/
+  head: 69ef58d
+  archived: false
+  latestVersion: "v0.10.6"
+  latestRelease: "v0.10.6"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T06:04:01Z
+timeline:
+  created: 2026-01-19
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-30
+  lastRelease: 2026-12-30
+  lastPrerelease: 
+popularity:
+  star: 41318
+  watcher: 157
+  fork: 3629
+  release: 144
+  contributor: 342
+  pullRequest: 4427
+  issue: 3456
+language:
+  Rust: 83570514
+  TypeScript: 5021080
+  JavaScript: 3777953
+  Python: 1067574
+  Shell: 440238
+  CSS: 255302
+  PowerShell: 97662
+  HTML: 56896
+  PLpgSQL: 53009
+  Gherkin: 21050
+  NSIS: 16630
+  Nix: 6599
+  Dockerfile: 5363
+  Batchfile: 1338
+totalBytes: 94391208
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 2
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-11-03
+    release: 4
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-10-04
+    release: 6
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-07-06
+    release: 22
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 144
+  mergedPR: 3060
+  openPR: 59
+  closedIssue: 3368
+  openIssue: 88
+  commit: 18048
+---
+path: /home/runner/.x-repo/github.com/Hmbown/CodeWhale
+collectedAt: 2027-01-02T06:05:36Z
+loc:
+  Rust:
+    code: 1979656
+    comments: 51129
+    blanks: 122267
+    files: 2355
+  Json:
+    code: 229224
+    comments: 0
+    blanks: 0
+    files: 658
+  JavaScript:
+    code: 175812
+    comments: 7726
+    blanks: 3969
+    files: 324
+  TypeScript:
+    code: 78175
+    comments: 4836
+    blanks: 5873
+    files: 631
+  Python:
+    code: 22052
+    comments: 528
+    blanks: 2652
+    files: 84
+  Tsx:
+    code: 10461
+    comments: 478
+    blanks: 692
+    files: 147
+  Sh:
+    code: 9638
+    comments: 990
+    blanks: 1114
+    files: 76
+  Css:
+    code: 7188
+    comments: 337
+    blanks: 563
+    files: 35
+  Toml:
+    code: 4204
+    comments: 3512
+    blanks: 672
+    files: 70
+  PowerShell:
+    code: 1786
+    comments: 14
+    blanks: 119
+    files: 9
+  Sql:
+    code: 1247
+    comments: 164
+    blanks: 104
+    files: 11
+  Yaml:
+    code: 983
+    comments: 224
+    blanks: 124
+    files: 23
+  Gherkin:
+    code: 357
+    comments: 12
+    blanks: 38
+    files: 10
+  Html:
+    code: 330
+    comments: 8
+    blanks: 40
+    files: 4
+  Nix:
+    code: 194
+    comments: 25
+    blanks: 22
+    files: 2
+  Svg:
+    code: 98
+    comments: 0
+    blanks: 0
+    files: 48
+  Dockerfile:
+    code: 54
+    comments: 25
+    blanks: 14
+    files: 1
+  Batch:
+    code: 37
+    comments: 1
+    blanks: 3
+    files: 3
+  Markdown:
+    code: 0
+    comments: 137300
+    blanks: 30715
+    files: 479
+  Text:
+    code: 0
+    comments: 3875
+    blanks: 926
+    files: 153
+total:
+  code: 2527990
+  comments: 296170
+  blanks: 177066
+  files: 5123
+---
+
+---
